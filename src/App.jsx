@@ -46,7 +46,7 @@ export default function App() {
       <div style={{ maxWidth: 900, margin: '0 auto', background: 'white', padding: 24, borderRadius: 16, boxShadow: '0 10px 25px rgba(0,0,0,0.1)' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 20 }}>
           <span style={{ fontSize: 24 }}>📄</span>
-          <h1>Gerador de Carimbo NOC</h1>
+          <h1 style={{ color: '#
         </div>
 
         <textarea
